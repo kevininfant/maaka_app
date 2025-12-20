@@ -435,7 +435,7 @@
     },
     {
       "name": "google_fonts",
-      "rootUri": "file:///C:/Users/KEVININFANT/AppData/Local/Pub/Cache/hosted/pub.dev/google_fonts-4.0.4",
+      "rootUri": "file:///C:/Users/KEVININFANT/AppData/Local/Pub/Cache/hosted/pub.dev/google_fonts-4.0.5",
       "packageUri": "lib/",
       "languageVersion": "2.14"
     },
@@ -489,9 +489,9 @@
     },
     {
       "name": "http",
-      "rootUri": "file:///C:/Users/KEVININFANT/AppData/Local/Pub/Cache/hosted/pub.dev/http-0.13.6",
+      "rootUri": "file:///C:/Users/KEVININFANT/AppData/Local/Pub/Cache/hosted/pub.dev/http-1.6.0",
       "packageUri": "lib/",
-      "languageVersion": "2.19"
+      "languageVersion": "3.4"
     },
     {
       "name": "http_parser",

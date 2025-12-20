@@ -1,38 +1,10 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:equatable/equatable.dart';
-import '../../data/models/profile_data_model.dart';
 import '../../data/repositories/profile_repository.dart';
+import 'profile_event.dart';
+import 'profile_state.dart';
 
-// Events
-abstract class ProfileEvent extends Equatable {
-  const ProfileEvent();
-  @override
-  List<Object> get props => [];
-}
-
-class LoadProfile extends ProfileEvent {}
-
-// States
-abstract class ProfileState extends Equatable {
-  const ProfileState();
-  @override
-  List<Object> get props => [];
-}
-
-class ProfileInitial extends ProfileState {}
-class ProfileLoading extends ProfileState {}
-class ProfileLoaded extends ProfileState {
-  final ProfileDataModel profile;
-  const ProfileLoaded(this.profile);
-  @override
-  List<Object> get props => [profile];
-}
-class ProfileError extends ProfileState {
-  final String message;
-  const ProfileError(this.message);
-  @override
-  List<Object> get props => [message];
-}
+export 'profile_event.dart';
+export 'profile_state.dart';
 
 // Bloc
 class ProfileBloc extends Bloc<ProfileEvent, ProfileState> {
